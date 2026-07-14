@@ -1,0 +1,10 @@
+[project]
+name = "multi-google-calendar-gmail-mcp"
+version = "0.1.0"
+description = "Multi-account Google MCP server — Gmail and Calendar APIs across every account you connect"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.2.0",
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.2",
+]
