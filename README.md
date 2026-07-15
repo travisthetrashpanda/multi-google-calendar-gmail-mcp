@@ -29,6 +29,21 @@ runs anywhere Python runs — including a headless Linux box.
 
 ## Setup
 
+### Easy mode — let your AI install it
+
+If you use Claude Code (or any coding agent), paste this and let it drive:
+
+> Read https://github.com/travisthetrashpanda/multi-google-calendar-gmail-mcp
+> and install it for me: clone it, walk me through the one-time Google Cloud
+> credential setup in its SETUP.md, help me connect my accounts with its
+> `connect` command, and register it with my MCP client.
+
+The agent handles the fiddly parts and can diagnose failures with the
+built-in `check` command; you just click Allow in the browser when Google
+asks. (Sensible to read what you're installing first — it's one Python file.)
+
+### Manual mode
+
 Requires [uv](https://docs.astral.sh/uv/) (`brew install uv` on macOS).
 
 ```sh
